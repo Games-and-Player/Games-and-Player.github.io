@@ -1,7 +1,45 @@
 {
     "schema_version": 2,
-    "generated_at": "2026-11-29T09:44:38+08:00",
+    "generated_at": "2026-11-30T23:12:04+08:00",
     "videos": [
+        {
+            "aid": 117699451556323,
+            "bvid": "BV1o411znEcw",
+            "title": "AI逆向，会逼迫GTA 6加速上PC吗？",
+            "cover": "https://i2.hdslb.com/bfs/archive/cf486d0a72837541a1220fe4094510c009fcd251.jpg",
+            "desc": "GTA 6经由泄露的xbox版本build文件，已经有人在利用AI逆向，进行PC版本移植的工作，这一情况会倒逼R星加速官方PC版本的发布吗？\n本期早餐车，我们就来聊聊这个话题。",
+            "tags": [
+                "上B站看播客",
+                "R星",
+                "PC",
+                "游戏杂谈",
+                "AI",
+                "主机游戏",
+                "游戏文化",
+                "GTA6",
+                "逆向工程",
+                "业界分析"
+            ],
+            "cid": 44024139162,
+            "created_at": "2026-11-30 07:30",
+            "created_timestamp": 1795995000,
+            "duration": 712,
+            "status_code": 0,
+            "status_description": "OK",
+            "is_available": true,
+            "status_check_time": "2026-11-30T23:11:58",
+            "deleted_found_at": null,
+            "restored_at": null,
+            "stat": {
+                "view": 21744,
+                "like": 1079,
+                "coin": 329,
+                "favorite": 210,
+                "danmaku": 122,
+                "at": "2026-11-30"
+            },
+            "cover_local": "covers/117699451556323.webp"
+        },
         {
             "aid": 117681885811008,
             "bvid": "BV1mFyUzkEmU",
@@ -73187,8 +73225,8 @@
         }
     ],
     "metadata": {
-        "total": 2095,
-        "available": 1150,
+        "total": 2096,
+        "available": 1151,
         "deleted": 940,
         "self_visible": 5,
         "reuploaded": 500,
@@ -73236,7 +73274,7 @@
                 "deleted": 0
             },
             "2026": {
-                "available": 211,
+                "available": 212,
                 "deleted": 2
             }
         },
