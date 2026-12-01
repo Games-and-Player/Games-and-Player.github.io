@@ -1,7 +1,45 @@
 {
     "schema_version": 2,
-    "generated_at": "2026-11-30T23:12:04+08:00",
+    "generated_at": "2026-12-02T06:28:13+08:00",
     "videos": [
+        {
+            "aid": 117704568608013,
+            "bvid": "BV1py1Dz5ENb",
+            "title": "有删减但不错，DCU新片泥面人观后感",
+            "cover": "https://i0.hdslb.com/bfs/archive/6899ad2db5d0f38ac2b4dbb3af3f3e153fecfd35.jpg",
+            "desc": "去看了DC新片《泥面人》，虽有删减但整体观感不错，看完后我顺带产生了一些关于超能力的奇怪想法。\n本期早餐车，我们就来聊聊这个话题。",
+            "tags": [
+                "上B站看播客",
+                "电影",
+                "DC",
+                "蝙蝠侠",
+                "哥谭",
+                "生活记录",
+                "clayface",
+                "观后感",
+                "超英电影",
+                "泥面人"
+            ],
+            "cid": 44045896139,
+            "created_at": "2026-12-01 07:30",
+            "created_timestamp": 1796081400,
+            "duration": 850,
+            "status_code": 0,
+            "status_description": "OK",
+            "is_available": true,
+            "status_check_time": "2026-12-02T06:28:08",
+            "deleted_found_at": null,
+            "restored_at": null,
+            "stat": {
+                "view": 9400,
+                "like": 719,
+                "coin": 222,
+                "favorite": 104,
+                "danmaku": 93,
+                "at": "2026-12-02"
+            },
+            "cover_local": "covers/117704568608013.webp"
+        },
         {
             "aid": 117699451556323,
             "bvid": "BV1o411znEcw",
@@ -73225,8 +73263,8 @@
         }
     ],
     "metadata": {
-        "total": 2096,
-        "available": 1151,
+        "total": 2097,
+        "available": 1152,
         "deleted": 940,
         "self_visible": 5,
         "reuploaded": 500,
@@ -73274,7 +73312,7 @@
                 "deleted": 0
             },
             "2026": {
-                "available": 212,
+                "available": 213,
                 "deleted": 2
             }
         },
