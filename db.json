@@ -1,7 +1,45 @@
 {
     "schema_version": 2,
-    "generated_at": "2026-12-02T06:28:13+08:00",
+    "generated_at": "2026-12-03T11:40:14+08:00",
     "videos": [
+        {
+            "aid": 117710558206296,
+            "bvid": "BV1XY1ezmEJf",
+            "title": "奇招迭出，聊聊GTA 6的宣发趣闻",
+            "cover": "https://i1.hdslb.com/bfs/archive/1cc9b404d312413904d572e7327bd3bfe50ece04.jpg",
+            "desc": "R星为gta 6砸下宣发费用，再加上不少蹭流量的自来水，以及各种跨界合作，由此诞生了许多奇怪且有趣的宣发内容。\n本期早餐车，我们就来聊聊这个话题。",
+            "tags": [
+                "上B站看播客",
+                "主机游戏",
+                "游戏杂谈",
+                "R星",
+                "夜店",
+                "GTA6",
+                "游戏文化",
+                "迈阿密热火",
+                "vice city",
+                "宣发"
+            ],
+            "cid": 44075060422,
+            "created_at": "2026-12-02 07:30",
+            "created_timestamp": 1796167800,
+            "duration": 870,
+            "status_code": 0,
+            "status_description": "OK",
+            "is_available": true,
+            "status_check_time": "2026-12-03T11:40:09",
+            "deleted_found_at": null,
+            "restored_at": null,
+            "stat": {
+                "view": 14136,
+                "like": 917,
+                "coin": 276,
+                "favorite": 182,
+                "danmaku": 76,
+                "at": "2026-12-03"
+            },
+            "cover_local": "covers/117710558206296.webp"
+        },
         {
             "aid": 117704568608013,
             "bvid": "BV1py1Dz5ENb",
@@ -73263,8 +73301,8 @@
         }
     ],
     "metadata": {
-        "total": 2097,
-        "available": 1152,
+        "total": 2098,
+        "available": 1153,
         "deleted": 940,
         "self_visible": 5,
         "reuploaded": 500,
@@ -73312,7 +73350,7 @@
                 "deleted": 0
             },
             "2026": {
-                "available": 213,
+                "available": 214,
                 "deleted": 2
             }
         },
