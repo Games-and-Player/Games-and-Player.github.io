@@ -1,7 +1,45 @@
 {
     "schema_version": 2,
-    "generated_at": "2026-12-03T11:40:14+08:00",
+    "generated_at": "2026-12-04T13:05:58+08:00",
     "videos": [
+        {
+            "aid": 117722084021703,
+            "bvid": "BV1mjkyztEtm",
+            "title": "钥匙卡风波，任天堂究竟在考虑什么",
+            "cover": "https://i0.hdslb.com/bfs/archive/77913135ef97fda24db7d430fa13a99aa5e6335b.jpg",
+            "desc": "卡比新作确认将会采用钥匙卡，这让很多玩家担心老任将会在未来大量使用，然而，这只是一种可能。\n本期早餐车，我们就来聊聊这个话题。",
+            "tags": [
+                "上B站看播客",
+                "游戏杂谈",
+                "HAL",
+                "任天堂",
+                "NS2",
+                "卡比",
+                "游戏文化",
+                "业界分析",
+                "实体游戏",
+                "钥匙卡"
+            ],
+            "cid": 44135612531,
+            "created_at": "2026-12-04 07:30",
+            "created_timestamp": 1796340600,
+            "duration": 749,
+            "status_code": 0,
+            "status_description": "OK",
+            "is_available": true,
+            "status_check_time": "2026-12-04T13:05:52",
+            "deleted_found_at": null,
+            "restored_at": null,
+            "stat": {
+                "view": 11850,
+                "like": 708,
+                "coin": 200,
+                "favorite": 176,
+                "danmaku": 100,
+                "at": "2026-12-04"
+            },
+            "cover_local": "covers/117722084021703.webp"
+        },
         {
             "aid": 117710558206296,
             "bvid": "BV1XY1ezmEJf",
@@ -73301,8 +73339,8 @@
         }
     ],
     "metadata": {
-        "total": 2098,
-        "available": 1153,
+        "total": 2099,
+        "available": 1154,
         "deleted": 940,
         "self_visible": 5,
         "reuploaded": 500,
@@ -73350,7 +73388,7 @@
                 "deleted": 0
             },
             "2026": {
-                "available": 214,
+                "available": 215,
                 "deleted": 2
             }
         },
