@@ -1,7 +1,45 @@
 {
     "schema_version": 2,
-    "generated_at": "2026-12-04T13:05:58+08:00",
+    "generated_at": "2026-12-05T21:11:30+08:00",
     "videos": [
+        {
+            "aid": 117727486287591,
+            "bvid": "BV12CkszMEHK",
+            "title": "一通折腾，终于让PC兼顾书房和卧室",
+            "cover": "https://i2.hdslb.com/bfs/archive/c4aae7d5df6f4c5b2790938582b0e981c3409c39.jpg",
+            "desc": "经过一番折腾，我调整了自己的电脑配置，并且利用itx小机箱，实现了pc在卧室和书房的无缝转换，成功令我满意，所以，本期节目，就来分享一番。",
+            "tags": [
+                "DIY",
+                "CPU",
+                "PC",
+                "vlog",
+                "ATX",
+                "卧室",
+                "GPU",
+                "电脑装机",
+                "折腾",
+                "Intel"
+            ],
+            "cid": 44162682467,
+            "created_at": "2026-12-05 19:30",
+            "created_timestamp": 1796470200,
+            "duration": 566,
+            "status_code": 0,
+            "status_description": "OK",
+            "is_available": true,
+            "status_check_time": "2026-12-05T21:11:25",
+            "deleted_found_at": null,
+            "restored_at": null,
+            "stat": {
+                "view": 4327,
+                "like": 455,
+                "coin": 174,
+                "favorite": 104,
+                "danmaku": 41,
+                "at": "2026-12-05"
+            },
+            "cover_local": "covers/117727486287591.webp"
+        },
         {
             "aid": 117722084021703,
             "bvid": "BV1mjkyztEtm",
@@ -73339,8 +73377,8 @@
         }
     ],
     "metadata": {
-        "total": 2099,
-        "available": 1154,
+        "total": 2100,
+        "available": 1155,
         "deleted": 940,
         "self_visible": 5,
         "reuploaded": 500,
@@ -73388,7 +73426,7 @@
                 "deleted": 0
             },
             "2026": {
-                "available": 215,
+                "available": 216,
                 "deleted": 2
             }
         },
