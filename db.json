@@ -1,7 +1,44 @@
 {
     "schema_version": 2,
-    "generated_at": "2026-12-07T23:01:19+08:00",
+    "generated_at": "2026-12-08T23:23:11+08:00",
     "videos": [
+        {
+            "aid": 117742887770719,
+            "bvid": "BV1RukUzUEK1",
+            "title": "GTA6通关，平庸的故事，却完美的讲述",
+            "cover": "https://i0.hdslb.com/bfs/archive/b1235e63a8748283f4efd74aecdb27db87fcf736.jpg",
+            "desc": "剧透警告，通关GTA 6，聊聊对于剧情的感受。",
+            "tags": [
+                "主机游戏",
+                "R星",
+                "游戏杂谈",
+                "故事",
+                "游戏文化",
+                "GTA6",
+                "vice city",
+                "通关感想",
+                "剧情感想"
+            ],
+            "cid": 44240997773,
+            "created_at": "2026-12-08 07:30",
+            "created_timestamp": 1796686200,
+            "duration": 1113,
+            "status_code": 0,
+            "status_description": "OK",
+            "is_available": true,
+            "status_check_time": "2026-12-08T23:23:06",
+            "deleted_found_at": null,
+            "restored_at": null,
+            "stat": {
+                "view": 19077,
+                "like": 1226,
+                "coin": 516,
+                "favorite": 383,
+                "danmaku": 214,
+                "at": "2026-12-08"
+            },
+            "cover_local": "covers/117742887770719.webp"
+        },
         {
             "aid": 117732938948066,
             "bvid": "BV1uXkYzNEze",
@@ -73415,8 +73452,8 @@
         }
     ],
     "metadata": {
-        "total": 2101,
-        "available": 1156,
+        "total": 2102,
+        "available": 1157,
         "deleted": 940,
         "self_visible": 5,
         "reuploaded": 500,
@@ -73464,7 +73501,7 @@
                 "deleted": 0
             },
             "2026": {
-                "available": 217,
+                "available": 218,
                 "deleted": 2
             }
         },
