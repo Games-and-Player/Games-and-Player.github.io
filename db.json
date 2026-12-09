@@ -1,7 +1,45 @@
 {
     "schema_version": 2,
-    "generated_at": "2026-12-08T23:23:11+08:00",
+    "generated_at": "2026-12-10T01:48:26+08:00",
     "videos": [
+        {
+            "aid": 117749346998682,
+            "bvid": "BV1cLkfzxEJW",
+            "title": "一年一度，我的TGA投票与预测",
+            "cover": "https://i1.hdslb.com/bfs/archive/8ff4d3387afc12bad2be573d4cf514ca5ec19bbf.jpg",
+            "desc": "一年一度的TGA又要来了。\n照例，一边给出自己的投票，也顺带当作是一个不着调的预测。",
+            "tags": [
+                "上B站看播客",
+                "游戏杂谈",
+                "TGA",
+                "预测",
+                "年度最佳",
+                "游戏文化",
+                "时之笛",
+                "GOTY",
+                "GTA 6",
+                "影之刃零"
+            ],
+            "cid": 44269046586,
+            "created_at": "2026-12-09 07:30",
+            "created_timestamp": 1796772600,
+            "duration": 1003,
+            "status_code": 0,
+            "status_description": "OK",
+            "is_available": true,
+            "status_check_time": "2026-12-10T01:48:21",
+            "deleted_found_at": null,
+            "restored_at": null,
+            "stat": {
+                "view": 21349,
+                "like": 998,
+                "coin": 296,
+                "favorite": 210,
+                "danmaku": 315,
+                "at": "2026-12-10"
+            },
+            "cover_local": "covers/117749346998682.webp"
+        },
         {
             "aid": 117742887770719,
             "bvid": "BV1RukUzUEK1",
@@ -73452,8 +73490,8 @@
         }
     ],
     "metadata": {
-        "total": 2102,
-        "available": 1157,
+        "total": 2103,
+        "available": 1158,
         "deleted": 940,
         "self_visible": 5,
         "reuploaded": 500,
@@ -73501,7 +73539,7 @@
                 "deleted": 0
             },
             "2026": {
-                "available": 218,
+                "available": 219,
                 "deleted": 2
             }
         },
