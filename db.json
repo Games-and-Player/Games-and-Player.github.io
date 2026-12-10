@@ -1,7 +1,45 @@
 {
     "schema_version": 2,
-    "generated_at": "2026-12-10T01:48:26+08:00",
+    "generated_at": "2026-12-11T03:29:44+08:00",
     "videos": [
+        {
+            "aid": 117755789581120,
+            "bvid": "BV1L5CizQELu",
+            "title": "特别好评，但这款游戏只活了11天",
+            "cover": "https://i0.hdslb.com/bfs/archive/24f5bf507e07a9a8a297c78b6d2f99ebfba6e7ce.jpg",
+            "desc": "一款叫做Arkheron的多人游戏，在上线进入EA阶段后，获得特别好评，但仅仅11天，便宣布停服倒闭，令人唏嘘。这背后的原因是什么呢？\n本期早餐车，我们就来聊聊这个话题。",
+            "tags": [
+                "上B站看播客",
+                "游戏杂谈",
+                "PVP",
+                "Arkheron",
+                "Bonfire Studios",
+                "倒闭",
+                "游戏文化",
+                "停服",
+                "early access",
+                "业界分析"
+            ],
+            "cid": 44306532458,
+            "created_at": "2026-12-10 07:30",
+            "created_timestamp": 1796859000,
+            "duration": 863,
+            "status_code": 0,
+            "status_description": "OK",
+            "is_available": true,
+            "status_check_time": "2026-12-11T03:29:38",
+            "deleted_found_at": null,
+            "restored_at": null,
+            "stat": {
+                "view": 17370,
+                "like": 814,
+                "coin": 207,
+                "favorite": 143,
+                "danmaku": 69,
+                "at": "2026-12-11"
+            },
+            "cover_local": "covers/117755789581120.webp"
+        },
         {
             "aid": 117749346998682,
             "bvid": "BV1cLkfzxEJW",
@@ -73490,8 +73528,8 @@
         }
     ],
     "metadata": {
-        "total": 2103,
-        "available": 1158,
+        "total": 2104,
+        "available": 1159,
         "deleted": 940,
         "self_visible": 5,
         "reuploaded": 500,
@@ -73539,7 +73577,7 @@
                 "deleted": 0
             },
             "2026": {
-                "available": 219,
+                "available": 220,
                 "deleted": 2
             }
         },
