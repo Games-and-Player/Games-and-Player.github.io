@@ -1,7 +1,45 @@
 {
     "schema_version": 2,
-    "generated_at": "2026-12-11T03:29:44+08:00",
+    "generated_at": "2026-12-12T04:42:00+08:00",
     "videos": [
+        {
+            "aid": 117765889398224,
+            "bvid": "BV1HKC4zKEFT",
+            "title": "TGA2026颁奖典礼口译直播回放",
+            "cover": "https://i1.hdslb.com/bfs/archive/0d2ad54f0d2441ad815438448e96b3b24fbaf297.jpg",
+            "desc": "TGA 2026颁奖典礼全程口译直播回放。",
+            "tags": [
+                "颁奖典礼",
+                "逆转裁判",
+                "直播录像",
+                "口译",
+                "时之笛",
+                "TGA",
+                "年度最佳",
+                "GOTY",
+                "GTA 6",
+                "影之刃零"
+            ],
+            "cid": 44354571806,
+            "created_at": "2026-12-11 13:11",
+            "created_timestamp": 1796965918,
+            "duration": 12528,
+            "status_code": 0,
+            "status_description": "OK",
+            "is_available": true,
+            "status_check_time": "2026-12-12T04:41:55",
+            "deleted_found_at": null,
+            "restored_at": null,
+            "stat": {
+                "view": 13623,
+                "like": 625,
+                "coin": 249,
+                "favorite": 174,
+                "danmaku": 268,
+                "at": "2026-12-12"
+            },
+            "cover_local": "covers/117765889398224.webp"
+        },
         {
             "aid": 117755789581120,
             "bvid": "BV1L5CizQELu",
@@ -73528,8 +73566,8 @@
         }
     ],
     "metadata": {
-        "total": 2104,
-        "available": 1159,
+        "total": 2105,
+        "available": 1160,
         "deleted": 940,
         "self_visible": 5,
         "reuploaded": 500,
@@ -73577,7 +73615,7 @@
                 "deleted": 0
             },
             "2026": {
-                "available": 220,
+                "available": 221,
                 "deleted": 2
             }
         },
