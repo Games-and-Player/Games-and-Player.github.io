@@ -1,7 +1,45 @@
 {
     "schema_version": 2,
-    "generated_at": "2026-12-12T04:42:00+08:00",
+    "generated_at": "2026-12-13T03:28:54+08:00",
     "videos": [
+        {
+            "aid": 117771828468392,
+            "bvid": "BV1Dbycz7EHN",
+            "title": "湖边的塞尔达，与瑟瑟发抖的冬",
+            "cover": "https://i1.hdslb.com/bfs/archive/c7ff5b7d439a19fb75a32ce37c17713f385dade9.jpg",
+            "desc": "在冬天的玄武湖边，拍拍素材，玩玩塞尔达时之笛，别有一番风味，但我不仅要顶住寒风，还需要面对电能不足的考验，这是一个挑战。",
+            "tags": [
+                "Vlog生活B面",
+                "日常",
+                "塞尔达传说",
+                "酷态科",
+                "酷态科5号卡片磁吸充电宝",
+                "户外",
+                "玄武湖",
+                "时之笛",
+                "冬天",
+                "雪王"
+            ],
+            "cid": 44383995064,
+            "created_at": "2026-12-12 19:30",
+            "created_timestamp": 1797075000,
+            "duration": 485,
+            "status_code": 0,
+            "status_description": "OK",
+            "is_available": true,
+            "status_check_time": "2026-12-13T03:28:49",
+            "deleted_found_at": null,
+            "restored_at": null,
+            "stat": {
+                "view": 7079,
+                "like": 677,
+                "coin": 210,
+                "favorite": 133,
+                "danmaku": 45,
+                "at": "2026-12-13"
+            },
+            "cover_local": "covers/117771828468392.webp"
+        },
         {
             "aid": 117765889398224,
             "bvid": "BV1HKC4zKEFT",
@@ -73566,8 +73604,8 @@
         }
     ],
     "metadata": {
-        "total": 2105,
-        "available": 1160,
+        "total": 2106,
+        "available": 1161,
         "deleted": 940,
         "self_visible": 5,
         "reuploaded": 500,
@@ -73615,7 +73653,7 @@
                 "deleted": 0
             },
             "2026": {
-                "available": 221,
+                "available": 222,
                 "deleted": 2
             }
         },
