@@ -1,7 +1,45 @@
 {
     "schema_version": 2,
-    "generated_at": "2026-12-13T17:01:52+08:00",
+    "generated_at": "2026-12-15T04:40:43+08:00",
     "videos": [
+        {
+            "aid": 117778388423961,
+            "bvid": "BV1o4CyzyEWs",
+            "title": "画饼成风，为何游戏公布越来越早",
+            "cover": "https://i0.hdslb.com/bfs/archive/0898c8e9683095081a120ad349252e8a38418caa.jpg",
+            "desc": "TGA上公布了不少预告片，但其中不少却是老面孔，现在游戏的宣发周期越来越长，游戏从公布logo到真正发售，已经变成了一场漫长的登场。\n本期早餐车，我们就来聊聊这个话题。",
+            "tags": [
+                "上B站看播客",
+                "CG",
+                "游戏杂谈",
+                "预告片",
+                "LOGO",
+                "TGA",
+                "游戏文化",
+                "画饼",
+                "宣发",
+                "业界分析"
+            ],
+            "cid": 44418793602,
+            "created_at": "2026-12-14 07:30",
+            "created_timestamp": 1797204600,
+            "duration": 844,
+            "status_code": 0,
+            "status_description": "OK",
+            "is_available": true,
+            "status_check_time": "2026-12-15T04:40:38",
+            "deleted_found_at": null,
+            "restored_at": null,
+            "stat": {
+                "view": 14412,
+                "like": 950,
+                "coin": 286,
+                "favorite": 176,
+                "danmaku": 90,
+                "at": "2026-12-15"
+            },
+            "cover_local": "covers/117778388423961.webp"
+        },
         {
             "aid": 117771828468392,
             "bvid": "BV1Dbycz7EHN",
@@ -73604,8 +73642,8 @@
         }
     ],
     "metadata": {
-        "total": 2106,
-        "available": 1161,
+        "total": 2107,
+        "available": 1162,
         "deleted": 940,
         "self_visible": 5,
         "reuploaded": 500,
@@ -73653,7 +73691,7 @@
                 "deleted": 0
             },
             "2026": {
-                "available": 222,
+                "available": 223,
                 "deleted": 2
             }
         },
