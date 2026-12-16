@@ -1,7 +1,83 @@
 {
     "schema_version": 2,
-    "generated_at": "2026-12-15T04:40:43+08:00",
+    "generated_at": "2026-12-16T08:11:48+08:00",
     "videos": [
+        {
+            "aid": 117788840565033,
+            "bvid": "BV1nUUNzRERM",
+            "title": "求稳心切，为何新IP变得越来越少",
+            "cover": "https://i2.hdslb.com/bfs/archive/8067d4fddfd266801d5b5f4969d480351680ea24.jpg",
+            "desc": "在大雪纷飞的户外，聊聊透过TGA热闹场面下，看出的一点寒意，那就是，为什么3A大作新IP越来越少，厂商都倾向老IP的续作与重制？\n本期早餐车，我们就来聊聊这个话题。",
+            "tags": [
+                "上B站看播客",
+                "IP",
+                "游戏杂谈",
+                "3A",
+                "创新",
+                "续作",
+                "游戏文化",
+                "TGA",
+                "remake",
+                "业界分析"
+            ],
+            "cid": 44466048655,
+            "created_at": "2026-12-16 07:30",
+            "created_timestamp": 1797377400,
+            "duration": 937,
+            "status_code": 0,
+            "status_description": "OK",
+            "is_available": true,
+            "status_check_time": "2026-12-16T08:11:39",
+            "deleted_found_at": null,
+            "restored_at": null,
+            "stat": {
+                "view": 2070,
+                "like": 140,
+                "coin": 55,
+                "favorite": 44,
+                "danmaku": 13,
+                "at": "2026-12-16"
+            },
+            "cover_local": "covers/117788840565033.webp"
+        },
+        {
+            "aid": 117783488633183,
+            "bvid": "BV14wC9zXEjq",
+            "title": "影之刃零，分量不止于一次获奖",
+            "cover": "https://i0.hdslb.com/bfs/archive/680ad5b492ced4fc33fac8063e604c14a4d8472c.jpg",
+            "desc": "影之刃零夺下了TGA年度最佳动作游戏的奖项，可喜可贺。但我觉得更有意义的是，它似乎找到了一种降低海外玩家接触武侠文化门槛的方式，极具借鉴意义。\n本期早餐车，我们就来聊聊这个话题。",
+            "tags": [
+                "上B站看播客",
+                "武侠",
+                "朋克",
+                "游戏杂谈",
+                "游戏文化",
+                "动作游戏",
+                "出海",
+                "TGA",
+                "影之刃",
+                "业界分析"
+            ],
+            "cid": 44441276211,
+            "created_at": "2026-12-15 07:30",
+            "created_timestamp": 1797291000,
+            "duration": 851,
+            "status_code": 0,
+            "status_description": "OK",
+            "is_available": true,
+            "status_check_time": "2026-12-16T08:11:39",
+            "deleted_found_at": null,
+            "restored_at": null,
+            "stat": {
+                "view": 13594,
+                "like": 1013,
+                "coin": 334,
+                "favorite": 191,
+                "danmaku": 123,
+                "at": "2026-12-16"
+            },
+            "cover_local": "covers/117783488633183.webp"
+        },
         {
             "aid": 117778388423961,
             "bvid": "BV1o4CyzyEWs",
@@ -73642,8 +73718,8 @@
         }
     ],
     "metadata": {
-        "total": 2107,
-        "available": 1162,
+        "total": 2109,
+        "available": 1164,
         "deleted": 940,
         "self_visible": 5,
         "reuploaded": 500,
@@ -73691,7 +73767,7 @@
                 "deleted": 0
             },
             "2026": {
-                "available": 223,
+                "available": 225,
                 "deleted": 2
             }
         },
