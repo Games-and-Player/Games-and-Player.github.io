@@ -1,7 +1,45 @@
 {
     "schema_version": 2,
-    "generated_at": "2026-12-16T08:11:48+08:00",
+    "generated_at": "2026-12-17T18:53:28+08:00",
     "videos": [
+        {
+            "aid": 117795870220234,
+            "bvid": "BV11tmmzLEn7",
+            "title": "门槛递增，游戏系列越悠久，新人越难进",
+            "cover": "https://i0.hdslb.com/bfs/archive/7165925cddede4cba13c6809fb56b8c13f0c99bf.jpg",
+            "desc": "看了《复联5》，深感系列门槛越来越高，对新人不友好，其实系列游戏也同样存在这样的问题，比如《如龙》和《生化》系列，那么厂商是否找到了解决之道呢？\n本期早餐车，我们就来聊聊这个话题。",
+            "tags": [
+                "上B站看播客",
+                "复仇者联盟",
+                "塞尔达传说",
+                "生化危机",
+                "如龙",
+                "游戏杂谈",
+                "最终幻想",
+                "游戏文化",
+                "系列游戏",
+                "业界分析"
+            ],
+            "cid": 44502614106,
+            "created_at": "2026-12-17 07:30",
+            "created_timestamp": 1797463800,
+            "duration": 919,
+            "status_code": 0,
+            "status_description": "OK",
+            "is_available": true,
+            "status_check_time": "2026-12-17T18:53:22",
+            "deleted_found_at": null,
+            "restored_at": null,
+            "stat": {
+                "view": 9903,
+                "like": 747,
+                "coin": 212,
+                "favorite": 169,
+                "danmaku": 91,
+                "at": "2026-12-17"
+            },
+            "cover_local": "covers/117795870220234.webp"
+        },
         {
             "aid": 117788840565033,
             "bvid": "BV1nUUNzRERM",
@@ -73718,8 +73756,8 @@
         }
     ],
     "metadata": {
-        "total": 2109,
-        "available": 1164,
+        "total": 2110,
+        "available": 1165,
         "deleted": 940,
         "self_visible": 5,
         "reuploaded": 500,
@@ -73767,7 +73805,7 @@
                 "deleted": 0
             },
             "2026": {
-                "available": 225,
+                "available": 226,
                 "deleted": 2
             }
         },
