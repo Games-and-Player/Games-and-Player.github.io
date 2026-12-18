@@ -1,7 +1,45 @@
 {
     "schema_version": 2,
-    "generated_at": "2026-12-17T18:53:28+08:00",
+    "generated_at": "2026-12-18T18:27:48+08:00",
     "videos": [
+        {
+            "aid": 117800987334882,
+            "bvid": "BV19TmozDE4V",
+            "title": "做UP整十年了，我还能继续吗？",
+            "cover": "https://i1.hdslb.com/bfs/archive/ad65864444e14be27a7c1d50cfe61f4761abaac0.jpg",
+            "desc": "不知不觉间，做UP主已经整整十年了。\n十年过来，我们都老了，也都发生了很多改变。我有很多话想说，也有很多感谢想要表达。\n本期早餐车，我们就来聊聊这个话题。",
+            "tags": [
+                "上B站看播客",
+                "游戏杂谈",
+                "日常",
+                "原创",
+                "感想",
+                "自媒体",
+                "感谢",
+                "十周年",
+                "闲聊",
+                "游戏文化"
+            ],
+            "cid": 44526341489,
+            "created_at": "2026-12-18 07:30",
+            "created_timestamp": 1797550200,
+            "duration": 1440,
+            "status_code": 0,
+            "status_description": "OK",
+            "is_available": true,
+            "status_check_time": "2026-12-18T18:27:42",
+            "deleted_found_at": null,
+            "restored_at": null,
+            "stat": {
+                "view": 20162,
+                "like": 2291,
+                "coin": 1886,
+                "favorite": 542,
+                "danmaku": 295,
+                "at": "2026-12-18"
+            },
+            "cover_local": "covers/117800987334882.webp"
+        },
         {
             "aid": 117795870220234,
             "bvid": "BV11tmmzLEn7",
@@ -73756,8 +73794,8 @@
         }
     ],
     "metadata": {
-        "total": 2110,
-        "available": 1165,
+        "total": 2111,
+        "available": 1166,
         "deleted": 940,
         "self_visible": 5,
         "reuploaded": 500,
@@ -73805,7 +73843,7 @@
                 "deleted": 0
             },
             "2026": {
-                "available": 226,
+                "available": 227,
                 "deleted": 2
             }
         },
