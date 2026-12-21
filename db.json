@@ -1,7 +1,45 @@
 {
     "schema_version": 2,
-    "generated_at": "2026-12-20T07:28:50+08:00",
+    "generated_at": "2026-12-21T19:41:24+08:00",
     "videos": [
+        {
+            "aid": 117817596712914,
+            "bvid": "BV1hPUsz4E8U",
+            "title": "并不拟真，但我们仍热爱皇牌空战",
+            "cover": "https://i0.hdslb.com/bfs/archive/b0b699df4b0575e69853a58ca09922be64068c04.jpg",
+            "desc": "周末买了皇牌空战8，于是不能自拔，打了一周末的飞机。\n游戏并非全无缺点，也当然并不拟真，但这不妨碍我们热爱AC系列。\n本期早餐车，我们就来聊聊这个话题。",
+            "tags": [
+                "上B站看播客",
+                "皇牌空战",
+                "空战",
+                "街机",
+                "游戏杂谈",
+                "AC8",
+                "游戏文化",
+                "万代南梦宫",
+                "游戏感受",
+                "ace combat"
+            ],
+            "cid": 44607078614,
+            "created_at": "2026-12-21 07:30",
+            "created_timestamp": 1797809400,
+            "duration": 943,
+            "status_code": 0,
+            "status_description": "OK",
+            "is_available": true,
+            "status_check_time": "2026-12-21T19:41:19",
+            "deleted_found_at": null,
+            "restored_at": null,
+            "stat": {
+                "view": 9776,
+                "like": 821,
+                "coin": 329,
+                "favorite": 189,
+                "danmaku": 106,
+                "at": "2026-12-21"
+            },
+            "cover_local": "covers/117817596712914.webp"
+        },
         {
             "aid": 117800987334882,
             "bvid": "BV19TmozDE4V",
@@ -73794,8 +73832,8 @@
         }
     ],
     "metadata": {
-        "total": 2111,
-        "available": 1153,
+        "total": 2112,
+        "available": 1154,
         "deleted": 953,
         "self_visible": 5,
         "reuploaded": 500,
@@ -73843,7 +73881,7 @@
                 "deleted": 3
             },
             "2026": {
-                "available": 218,
+                "available": 219,
                 "deleted": 11
             }
         },
