@@ -1,7 +1,45 @@
 {
     "schema_version": 2,
-    "generated_at": "2026-12-27T08:06:04+08:00",
+    "generated_at": "2026-12-28T20:56:44+08:00",
     "videos": [
+        {
+            "aid": 117858046777672,
+            "bvid": "BV1BZ2LzkEHH",
+            "title": "格局变幻，PC市场对主机微弱反超",
+            "cover": "https://i2.hdslb.com/bfs/archive/3d5f4b3e9b62c41a012d51ec8a6e3d41ac6bd9a8.jpg",
+            "desc": "根据Newzoo统计，2026年PC游戏市场规模以微弱优势超越主机，但主机爱好者并不需要悲观，反而是，未来二者间的融合充满了各种可能。\n本期早餐车，我们就来聊聊这个话题。",
+            "tags": [
+                "上B站看播客",
+                "游戏杂谈",
+                "PC",
+                "steam",
+                "游戏文化",
+                "主机",
+                "xbox",
+                "ps5",
+                "ns2",
+                "业界分析"
+            ],
+            "cid": 44830294422,
+            "created_at": "2026-12-28 07:30",
+            "created_timestamp": 1798414200,
+            "duration": 761,
+            "status_code": 0,
+            "status_description": "OK",
+            "is_available": true,
+            "status_check_time": "2026-12-28T20:56:39",
+            "deleted_found_at": null,
+            "restored_at": null,
+            "stat": {
+                "view": 13556,
+                "like": 852,
+                "coin": 282,
+                "favorite": 161,
+                "danmaku": 125,
+                "at": "2026-12-28"
+            },
+            "cover_local": "covers/117858046777672.webp"
+        },
         {
             "aid": 117845967181992,
             "bvid": "BV1WiSTziEpX",
@@ -73984,8 +74022,8 @@
         }
     ],
     "metadata": {
-        "total": 2116,
-        "available": 1158,
+        "total": 2117,
+        "available": 1159,
         "deleted": 953,
         "self_visible": 5,
         "reuploaded": 500,
@@ -74033,7 +74071,7 @@
                 "deleted": 3
             },
             "2026": {
-                "available": 223,
+                "available": 224,
                 "deleted": 11
             }
         },
