@@ -1,7 +1,45 @@
 {
     "schema_version": 2,
-    "generated_at": "2026-12-28T20:56:44+08:00",
+    "generated_at": "2026-12-29T20:18:06+08:00",
     "videos": [
+        {
+            "aid": 117862878480819,
+            "bvid": "BV1Lm1ZzxEms",
+            "title": "灰发玩家，岁月不曾带走热爱",
+            "cover": "https://i2.hdslb.com/bfs/archive/10fdd4c62d23c9e2abe27204efc5bba2acbe865c.jpg",
+            "desc": "最近业界开始关注所谓灰发玩家，也就是四五十岁玩家的需求，我没有灰发，我甚至没有头发，但是，岁月不曾带走我对于游戏的热爱。\n本期早餐车，我们就来聊聊这个话题。",
+            "tags": [
+                "上B站看播客",
+                "人生",
+                "魂斗罗",
+                "游戏杂谈",
+                "世代交替",
+                "感悟",
+                "玩家",
+                "岁月",
+                "游戏文化",
+                "中年玩家"
+            ],
+            "cid": 44853365060,
+            "created_at": "2026-12-29 07:30",
+            "created_timestamp": 1798500600,
+            "duration": 809,
+            "status_code": 0,
+            "status_description": "OK",
+            "is_available": true,
+            "status_check_time": "2026-12-29T20:18:00",
+            "deleted_found_at": null,
+            "restored_at": null,
+            "stat": {
+                "view": 13313,
+                "like": 982,
+                "coin": 387,
+                "favorite": 172,
+                "danmaku": 177,
+                "at": "2026-12-29"
+            },
+            "cover_local": "covers/117862878480819.webp"
+        },
         {
             "aid": 117858046777672,
             "bvid": "BV1BZ2LzkEHH",
@@ -74022,8 +74060,8 @@
         }
     ],
     "metadata": {
-        "total": 2117,
-        "available": 1159,
+        "total": 2118,
+        "available": 1160,
         "deleted": 953,
         "self_visible": 5,
         "reuploaded": 500,
@@ -74071,7 +74109,7 @@
                 "deleted": 3
             },
             "2026": {
-                "available": 224,
+                "available": 225,
                 "deleted": 11
             }
         },
