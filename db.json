@@ -1,7 +1,45 @@
 {
     "schema_version": 2,
-    "generated_at": "2026-12-29T20:18:06+08:00",
+    "generated_at": "2026-12-30T19:45:04+08:00",
     "videos": [
+        {
+            "aid": 117869186650318,
+            "bvid": "BV1RV2uz7EcL",
+            "title": "两时十四天，steam退款机制的利与弊",
+            "cover": "https://i2.hdslb.com/bfs/archive/4b89af8ef22e729a48e8aff18e5ec136e7891843.jpg",
+            "desc": "据一则不太可信的爆料称，steam退款机制将改为按进度而非现在的按时间计算，实则若果如此，则问题恐怕一样也会很多。\n本期早餐车，我们就来聊聊这个话题。",
+            "tags": [
+                "上B站看播客",
+                "游戏杂谈",
+                "试玩",
+                "steam",
+                "爆料",
+                "游戏文化",
+                "退款",
+                "数字版",
+                "业界分析",
+                "before your eyes"
+            ],
+            "cid": 44885543052,
+            "created_at": "2026-12-30 07:30",
+            "created_timestamp": 1798587000,
+            "duration": 891,
+            "status_code": 0,
+            "status_description": "OK",
+            "is_available": true,
+            "status_check_time": "2026-12-30T19:44:59",
+            "deleted_found_at": null,
+            "restored_at": null,
+            "stat": {
+                "view": 9856,
+                "like": 713,
+                "coin": 222,
+                "favorite": 136,
+                "danmaku": 56,
+                "at": "2026-12-30"
+            },
+            "cover_local": "covers/117869186650318.webp"
+        },
         {
             "aid": 117862878480819,
             "bvid": "BV1Lm1ZzxEms",
@@ -74060,8 +74098,8 @@
         }
     ],
     "metadata": {
-        "total": 2118,
-        "available": 1160,
+        "total": 2119,
+        "available": 1161,
         "deleted": 953,
         "self_visible": 5,
         "reuploaded": 500,
@@ -74109,7 +74147,7 @@
                 "deleted": 3
             },
             "2026": {
-                "available": 225,
+                "available": 226,
                 "deleted": 11
             }
         },
