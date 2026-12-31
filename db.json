@@ -1,7 +1,42 @@
 {
     "schema_version": 2,
-    "generated_at": "2026-12-30T19:45:04+08:00",
+    "generated_at": "2026-12-31T20:08:00+08:00",
     "videos": [
+        {
+            "aid": 117875159339330,
+            "bvid": "BV1R52CzyEVt",
+            "title": "异度2升级，不容错过的脱胎换骨",
+            "cover": "https://i1.hdslb.com/bfs/archive/47782abd96f8e95f0f69ff07a6f1c9522b83b629.jpg",
+            "desc": "终于等到了异度2的NS2 Edition，虽然不能称为完美，但依旧是脱胎换骨的变化。\n本期早餐车，就来聊聊这个话题，同时，狠狠推介一下异度2.",
+            "tags": [
+                "上B站看播客",
+                "游戏杂谈",
+                "NS",
+                "游戏文化",
+                "NS2",
+                "异度神剑2",
+                "xenoblade 2"
+            ],
+            "cid": 44918244063,
+            "created_at": "2026-12-31 07:30",
+            "created_timestamp": 1798673400,
+            "duration": 822,
+            "status_code": 0,
+            "status_description": "OK",
+            "is_available": true,
+            "status_check_time": "2026-12-31T20:07:55",
+            "deleted_found_at": null,
+            "restored_at": null,
+            "stat": {
+                "view": 12030,
+                "like": 872,
+                "coin": 354,
+                "favorite": 172,
+                "danmaku": 122,
+                "at": "2026-12-31"
+            },
+            "cover_local": "covers/117875159339330.webp"
+        },
         {
             "aid": 117869186650318,
             "bvid": "BV1RV2uz7EcL",
@@ -74098,8 +74133,8 @@
         }
     ],
     "metadata": {
-        "total": 2119,
-        "available": 1161,
+        "total": 2120,
+        "available": 1162,
         "deleted": 953,
         "self_visible": 5,
         "reuploaded": 500,
@@ -74147,7 +74182,7 @@
                 "deleted": 3
             },
             "2026": {
-                "available": 226,
+                "available": 227,
                 "deleted": 11
             }
         },
