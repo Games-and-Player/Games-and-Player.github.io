@@ -1,7 +1,45 @@
 {
     "schema_version": 2,
-    "generated_at": "2026-12-31T20:08:00+08:00",
+    "generated_at": "2027-01-01T20:34:49+08:00",
     "videos": [
+        {
+            "aid": 117885494171151,
+            "bvid": "BV1842ez1EYY",
+            "title": "2027年，鸭子也不会活着离开南京",
+            "cover": "https://i0.hdslb.com/bfs/archive/e55672447e580ee80f7d1ddefade3820a84001b8.jpg",
+            "desc": "2027年的第一天，楼下斩来四分之一只鸭子，边吃边聊南北烤鸭之区别。\n祝大家元旦快乐，2027万事胜意。",
+            "tags": [
+                "记录我的美食日常",
+                "吃播",
+                "北京",
+                "南京",
+                "生活记录",
+                "祝福",
+                "鸭子",
+                "烤鸭",
+                "闲聊",
+                "卤菜"
+            ],
+            "cid": 44972838268,
+            "created_at": "2027-01-01 15:58",
+            "created_timestamp": 1798790322,
+            "duration": 1025,
+            "status_code": 0,
+            "status_description": "OK",
+            "is_available": true,
+            "status_check_time": "2027-01-01T20:34:43",
+            "deleted_found_at": null,
+            "restored_at": null,
+            "stat": {
+                "view": 6195,
+                "like": 689,
+                "coin": 272,
+                "favorite": 154,
+                "danmaku": 98,
+                "at": "2027-01-01"
+            },
+            "cover_local": "covers/117885494171151.webp"
+        },
         {
             "aid": 117875159339330,
             "bvid": "BV1R52CzyEVt",
@@ -74133,8 +74171,8 @@
         }
     ],
     "metadata": {
-        "total": 2120,
-        "available": 1162,
+        "total": 2121,
+        "available": 1163,
         "deleted": 953,
         "self_visible": 5,
         "reuploaded": 500,
@@ -74184,6 +74222,10 @@
             "2026": {
                 "available": 227,
                 "deleted": 11
+            },
+            "2027": {
+                "available": 1,
+                "deleted": 0
             }
         },
         "last_recheck": "2026-12-27"
